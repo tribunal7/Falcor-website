@@ -1,3 +1,4 @@
+import {veronaStudies} from '@/lib/veronaStudies';
 const questions = [
   [
     "Does Verona Grey look like concrete",
@@ -76,6 +77,16 @@ export default function VeronaGrey({p}:{p:Product}) {
   <section className="section stone"><div className="shell two-col">
    <div><h2>Frequently asked questions</h2><Link className="education-backlink" href="/education/how-much-porcelain-tile-to-order/">Estimate your tile order</Link></div>
    <div className={styles.faq}>{questions.map(([q,a])=><details key={q}><summary>{q}?</summary><p>{a}</p></details>)}</div>
+  </div></section>
+  <section id="florida-studies" className="section"><div className="shell">
+   <p className="eyebrow">Verona Grey · Case studies</p>
+   <h2>Five Florida design studies</h2>
+   <p style={{marginBottom:32}}>Explore independent Falcor renderings inspired by Florida properties. Each study considers a different layout decision.</p>
+   <div className="case-index-grid">{veronaStudies.map(c=>
+    <Link key={c.slug} href={`/case-studies/${c.slug}/`} className="study-card">
+     <img src={c.hero} alt={c.images[0].alt} loading="lazy"/>
+     <div><p className="eyebrow">{c.city}, FL · {c.sector}</p><h3>{c.title}</h3><p>{c.challenge}</p><span>View design study →</span></div>
+    </Link>)}</div>
   </div></section>
   <section id="quote" className="section"><div className="shell quote-layout">
    <div><p className="eyebrow">Pricing and samples</p><h2>Planning a project?</h2><p>Send us your square footage, delivery ZIP code and timeline for availability, volume pricing and a shipping estimate. For a sample, mention Verona Grey in your project details.</p></div>
