@@ -16,7 +16,7 @@ export const veronaStudies = [
     ],
     "product": "Verona Grey",
     "productSlug": "verona-grey-24x48",
-    "challenge": "How can a showroom change its vehicle lineup without rearranging the floor pattern every time?",
+    "challenge": "A silver coupe sits just inside the glass storefront. Across the room, a dark green car occupies a second display bay. One continuous floor gives the showroom team room to change the lineup.",
     "seo": {
       "title": "West Palm Beach Automotive Tile Study | Verona Grey",
       "description": "Explore a West Palm Beach design study with Verona Grey 24×48 matte porcelain. Let the cars set the color.",
@@ -25,7 +25,7 @@ export const veronaStudies = [
     "sections": [
       {
         "heading": "Let the cars set the color",
-        "text": "The charcoal coupe and deep green car share a single field of Verona Grey. A narrow grey joint keeps the grid visible at close range without outlining individual display bays. The matte surface leaves the strongest highlights on the bodywork."
+        "text": "The ceiling baffles cast bright bands across the silver bodywork. Below, the matte surface of Verona Grey picks up the softer shadows of the palms outside. The grout follows the glazing across both bays, so moving a vehicle leaves no empty border around its former position."
       },
       {
         "heading": "Lay out the floor from the storefront",
@@ -35,7 +35,7 @@ export const veronaStudies = [
     "faqs": [
       {
         "question": "Can cars drive over this tile?",
-        "answer": "The rendering explores appearance only. Before specifying vehicle areas, obtain written approval for the anticipated wheel loads, turning movements and complete floor assembly."
+        "answer": "Before specifying tile for a vehicle bay, ask the manufacturer to review wheel loads, turning movements and the complete floor assembly. Include vehicle entry points in that review."
       }
     ]
   },
@@ -56,7 +56,7 @@ export const veronaStudies = [
     ],
     "product": "Verona Grey",
     "productSlug": "verona-grey-24x48",
-    "challenge": "The check-in desk needs to stand out from the entry while guests can still see the route to the courtyard.",
+    "challenge": "Three brass pendants draw guests to the emerald reception desk. A clear strip of grey porcelain leads past the queue to the courtyard fountain.",
     "seo": {
       "title": "West Palm Beach Hospitality Tile Study | Verona Grey",
       "description": "Explore a West Palm Beach design study with Verona Grey 24×48 matte porcelain. Change scale at the counter.",
@@ -65,7 +65,7 @@ export const veronaStudies = [
     "sections": [
       {
         "heading": "Change scale at the counter",
-        "text": "Small green squares catch the light beneath three brass pendants. The much larger Verona Grey rectangles give the eye a place to rest. Their warm grey tone connects the plaster arches and the pale stone counter without repeating the green."
+        "text": "The counter face packs dozens of small glazed squares into the same width as a few floor tiles. That change in scale gives the desk its prominence. The warm grey of Verona Grey also picks up the shadow beneath the limestone-colored counter, tying the desk to the plaster arches."
       },
       {
         "heading": "Test the approach with luggage",
@@ -96,7 +96,7 @@ export const veronaStudies = [
     ],
     "product": "Verona Grey",
     "productSlug": "verona-grey-24x48",
-    "challenge": "Two elevator banks face each other across a compact lobby. The challenge is keeping the bay view central from either doorway.",
+    "challenge": "The first view out of either elevator is a bronze door across the hall. A turn toward the windows brings the full width of Biscayne Bay into view.",
     "seo": {
       "title": "Miami Multifamily Tile Study | Verona Grey",
       "description": "Explore a Miami design study with Verona Grey 24×48 matte porcelain. Frame the view with a balanced grid.",
@@ -105,7 +105,7 @@ export const veronaStudies = [
     "sections": [
       {
         "heading": "Frame the view with a balanced grid",
-        "text": "Pale oak walls and bronze doors bring warmth to both sides of the room. A grey joint close to the color of Verona Grey softens the lines between tiles so the curved bench stands out against the water."
+        "text": "A low curved bench sits between the elevator banks and the glass. The straight joints in the Verona Grey floor give its silhouette a crisp edge. A close grout match lets the lines fade in the daylight near the window, where the view takes over."
       },
       {
         "heading": "Start at the elevator sills",
@@ -136,7 +136,7 @@ export const veronaStudies = [
     ],
     "product": "Verona Grey",
     "productSlug": "verona-grey-24x48",
-    "challenge": "The kitchen island and sliding doors define two competing lines in an open room. Which should guide the tile layout?",
+    "challenge": "A row of black stools marks the kitchen edge. Beyond it, the same grey porcelain runs past the sofa to the sliders overlooking the canal.",
     "seo": {
       "title": "Boca Raton Residential Tile Study | Verona Grey",
       "description": "Explore a Boca Raton design study with Verona Grey 24×48 matte porcelain. Follow the island through the room.",
@@ -144,8 +144,8 @@ export const veronaStudies = [
     },
     "sections": [
       {
-        "heading": "Follow the island through the room",
-        "text": "In this imagined waterfront home, the island sets the long direction of the floor. Verona Grey continues beneath the stools and into the seating area. A soft grey joint keeps the open walkway from looking like a separate strip of flooring."
+        "heading": "Where the island meets the floor",
+        "text": "The waterfall end of the island meets the floor in the middle of the main sightline. Keeping the grout close to the color of Verona Grey softens that junction. At the far end of the room, the black door track forms a clear boundary between the interior and the terrace."
       },
       {
         "heading": "Check the view from the sofa",
@@ -176,7 +176,7 @@ export const veronaStudies = [
     ],
     "product": "Verona Grey",
     "productSlug": "verona-grey-24x48",
-    "challenge": "Visitors need to find reception, the waiting area and a glass conference room without a maze of floor borders.",
+    "challenge": "A walnut desk anchors the left side of reception. Across the aisle, glass doors open to the boardroom. The waiting area sits straight ahead at the windows.",
     "seo": {
       "title": "Fort Lauderdale Office Tile Study | Verona Grey",
       "description": "Explore a Fort Lauderdale design study with Verona Grey 24×48 matte porcelain. Use the desk as a landmark.",
@@ -185,7 +185,7 @@ export const veronaStudies = [
     "sections": [
       {
         "heading": "Use the desk as a landmark",
-        "text": "The dark walnut desk draws attention first. A continuous field of Verona Grey leads past it to seating at the windows. Along the boardroom wall, a subtle grout color keeps the floor grid from competing with the closely spaced black frames."
+        "text": "A slim band of light follows the base of the walnut desk. The matte grey tile picks up a soft glow along that edge, giving visitors a visual cue as they approach reception. Opposite the desk, the low contrast between grout and tile keeps the floor lines from competing with the black boardroom frames."
       },
       {
         "heading": "Coordinate glass and floor plans",
