@@ -80,12 +80,12 @@ export default function VeronaGrey({p}:{p:Product}) {
   </div></section>
   <section id="florida-studies" className="section"><div className="shell">
    <p className="eyebrow">Verona Grey · Case studies</p>
-   <h2>Five Florida design studies</h2>
+   <h2>Five Florida case studies</h2>
    <p style={{marginBottom:32}}>Explore independent Falcor renderings inspired by Florida properties. Each study considers a different layout decision.</p>
    <div className="case-index-grid">{veronaStudies.map(c=>
     <Link key={c.slug} href={`/case-studies/${c.slug}/`} className="study-card">
      <img src={c.hero} alt={c.images[0].alt} loading="lazy"/>
-     <div><p className="eyebrow">{c.city}, FL · {c.sector}</p><h3>{c.title}</h3><p>{c.challenge}</p><span>View design study →</span></div>
+     <div><p className="eyebrow">{c.city}, FL · {c.sector}</p><h3>{c.title}</h3><p>{c.challenge}</p><span>View case study →</span></div>
     </Link>)}</div>
   </div></section>
   <section id="quote" className="section"><div className="shell quote-layout">

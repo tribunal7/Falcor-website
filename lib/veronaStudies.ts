@@ -19,7 +19,7 @@ export const veronaStudies = [
     "challenge": "A silver coupe sits just inside the glass storefront. Across the room, a dark green car occupies a second display bay. One continuous floor gives the showroom team room to change the lineup.",
     "seo": {
       "title": "West Palm Beach Automotive Tile Study | Verona Grey",
-      "description": "Explore a West Palm Beach design study with Verona Grey 24×48 matte porcelain. Let the cars set the color.",
+      "description": "Explore a West Palm Beach case study with Verona Grey 24×48 matte porcelain. Let the cars set the color.",
       "heading": "A showroom floor for changing displays"
     },
     "sections": [
@@ -79,7 +79,7 @@ export const veronaStudies = [
     "challenge": "Three brass pendants draw guests to the emerald reception desk. A clear strip of grey porcelain leads past the queue to the courtyard fountain.",
     "seo": {
       "title": "West Palm Beach Hospitality Tile Study | Verona Grey",
-      "description": "Explore a West Palm Beach design study with Verona Grey 24×48 matte porcelain. Change scale at the counter.",
+      "description": "Explore a West Palm Beach case study with Verona Grey 24×48 matte porcelain. Change scale at the counter.",
       "heading": "An emerald welcome in a hotel lobby"
     },
     "sections": [
@@ -139,7 +139,7 @@ export const veronaStudies = [
     "challenge": "The first view out of either elevator is a bronze door across the hall. A turn toward the windows brings the full width of Biscayne Bay into view.",
     "seo": {
       "title": "Miami Multifamily Tile Study | Verona Grey",
-      "description": "Explore a Miami design study with Verona Grey 24×48 matte porcelain. Frame the view with a balanced grid.",
+      "description": "Explore a Miami case study with Verona Grey 24×48 matte porcelain. Frame the view with a balanced grid.",
       "heading": "A shared lobby facing Biscayne Bay"
     },
     "sections": [
@@ -199,7 +199,7 @@ export const veronaStudies = [
     "challenge": "A row of black stools marks the kitchen edge. Beyond it, the same grey porcelain runs past the sofa to the sliders overlooking the canal.",
     "seo": {
       "title": "Boca Raton Residential Tile Study | Verona Grey",
-      "description": "Explore a Boca Raton design study with Verona Grey 24×48 matte porcelain. Follow the island through the room.",
+      "description": "Explore a Boca Raton case study with Verona Grey 24×48 matte porcelain. Follow the island through the room.",
       "heading": "One floor from kitchen to waterfront"
     },
     "sections": [
@@ -259,7 +259,7 @@ export const veronaStudies = [
     "challenge": "A walnut desk anchors the left side of reception. Across the aisle, glass doors open to the boardroom. The waiting area sits straight ahead at the windows.",
     "seo": {
       "title": "Fort Lauderdale Office Tile Study | Verona Grey",
-      "description": "Explore a Fort Lauderdale design study with Verona Grey 24×48 matte porcelain. Use the desk as a landmark.",
+      "description": "Explore a Fort Lauderdale case study with Verona Grey 24×48 matte porcelain. Use the desk as a landmark.",
       "heading": "A clear path through reception"
     },
     "sections": [
