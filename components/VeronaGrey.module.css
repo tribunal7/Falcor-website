@@ -1,0 +1,6 @@
+.gallery { min-width: 0 }
+.gallery button img { object-fit: contain }
+.gallery :global(.thumb-grid) { grid-template-columns: repeat(4,minmax(0,1fr)) }
+.faq details { border-bottom: 1px solid #0002; padding: 1.2rem 0 }
+.faq summary { cursor: pointer; font-weight: 600 }
+.faq p { margin-top: .8rem; line-height: 1.6 }
