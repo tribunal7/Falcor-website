@@ -7,7 +7,7 @@ const targets=[
  ['Surface wear on glazed tile','PEI V'],
  ['Stain resistance','Class 5'],
  ['Chemical resistance on glazed tile','GA / GLA / GHA'],
- ['Water absorption','≤ 0.5%'],
+ ['Water absorption (ASTM C373)','≤ 0.1% by weight · Target'],
  ['Frost resistance','Pass'],
  ['Wet slip resistance (DCOF)','Awaiting test report'],
  ['Breaking strength','Awaiting test report']
@@ -26,6 +26,7 @@ export default function ImportPreview({p}:{p:Product}){
  <div className="spec-chips"><span>24 × 48 in.</span><span>{p.finish}</span><span>8 sq. ft. nominal</span></div>
  <p className="long-copy">{p.description}</p>
  <p><strong>Estimated shade variation</strong> · {p.shade}</p>
+ <p><strong>Water resistance</strong> · Target absorption of 0.1% or less by weight. Factory testing pending confirmation.</p>
  <div className="button-row"><a className="button button-dark" href="#quote">Request pricing</a>
  <a className="button button-light" href="#tests">Review test targets</a></div>
  <p><Link className="text-link" href={'/porcelain-tile/'+other.slug+'/'}>Compare {other.name} →</Link></p>
