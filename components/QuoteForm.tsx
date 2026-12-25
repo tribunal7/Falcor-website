@@ -2,7 +2,7 @@
 import {FormEvent,useEffect,useState} from 'react';
 import {products} from '@/lib/data';
 
-export default function QuoteForm({product}:{product?:string}){
+export default function QuoteForm({product,allowSample=false}:{product?:string;allowSample?:boolean}){
   const [selectedProduct,setSelectedProduct]=useState(product||'');
   const [submitting,setSubmitting]=useState(false);
   const [submitError,setSubmitError]=useState('');
@@ -20,6 +20,7 @@ export default function QuoteForm({product}:{product?:string}){
 
     const form=event.currentTarget;
     const formData=new FormData(form);
+    if(formData.get('sample')) formData.set('message','Sample requested. '+String(formData.get('message')||''));
     const body=new URLSearchParams();
     formData.forEach((value,key)=>body.append(key,String(value)));
 
@@ -122,6 +123,7 @@ export default function QuoteForm({product}:{product?:string}){
       </label>
     </div>
 
+    {allowSample && <label style={{display:'flex',alignItems:'center',gap:10}}><input name="sample" type="checkbox" value="Requested" style={{width:18,height:18}}/>Include a sample request for the selected tile</label>}
     <label>Project Details <span className="optional-label">(Optional)</span>
       <textarea name="message" rows={5} placeholder="Tell us what you’re sourcing and where it needs to go."/>
     </label>

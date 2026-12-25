@@ -30,3 +30,22 @@ html,body{max-width:100%;overflow-x:hidden}
 .falcor-guide th, .falcor-guide td { text-align: left; padding: .55em; border-bottom: 1px solid #ccc; }
 .falcor-guide a, .education-backlink { text-decoration: underline; text-underline-offset: .15em; }
 .education-backlink { display: block; margin: .4em 0; }
+
+.import-detail section[id]{scroll-margin-top:105px}
+.import-detail .main-product-image img{object-fit:contain}
+.import-detail .thumb-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.import-detail .thumb,.import-detail .product-detail-grid>*{min-width:0}
+.import-links{display:flex;gap:14px 22px;flex-wrap:wrap;margin-top:20px;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.room-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,305px),1fr));gap:32px 22px;margin-top:32px}
+.room-list img{width:100%;height:auto;aspect-ratio:1.52;object-fit:cover;margin-bottom:18px}
+.room-list a:hover h3{text-decoration:underline}
+.import-detail details,.import-detail dl>div{padding:16px 0;border-bottom:1px solid #b8b5ac}
+.import-detail dl{margin:0}
+.import-detail dl>div{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.import-detail dd{margin:0}
+.import-detail summary,.import-detail dt{font-weight:600}
+.import-detail summary{cursor:pointer}
+.estimate-fields{display:grid;gap:16px}
+.estimate-fields input{display:block;width:100%;border:1px solid #bbb6aa;padding:14px;font-size:16px;margin-top:6px;background:white;color:#222}
+.estimate-fields output{padding:20px;background:#193633;color:white;line-height:1.6}
+@media(max-width:800px){.import-detail .two-col,.import-detail .quote-layout,.import-detail .product-detail-grid,.import-room .two-col{grid-template-columns:minmax(0,1fr);gap:26px}.import-detail .thumb-grid{grid-template-columns:repeat(3,1fr)}}

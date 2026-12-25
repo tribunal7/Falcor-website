@@ -1,3 +1,4 @@
+import {rooms} from '@/lib/importRooms';
 import {veronaStudies} from '@/lib/veronaStudies';
 import type {MetadataRoute} from 'next';
 import {products,cases} from '@/lib/data';
@@ -13,6 +14,7 @@ export default function sitemap():MetadataRoute.Sitemap {
   return [
     ...fixed.map(u => ({url: siteUrl + u + '/', changeFrequency: 'weekly' as const, priority: u === '' ? 1 : 0.7})),
     ...keywordCollections.map(slug => ({url: `${siteUrl}/porcelain-tile/shop/${slug}/`, changeFrequency: 'weekly' as const, priority: 0.8})),
+    ...rooms.map(r=>({url: siteUrl + "/design-ideas/"+r.slug+"/"})),
     ...products.map(p => ({url: `${siteUrl}/porcelain-tile/${p.slug}/`, changeFrequency: 'weekly' as const, priority: 0.9})),
     ...publishedCases.map(c => ({url: `${siteUrl}/case-studies/${c.slug}/`, changeFrequency: 'monthly' as const, priority: 0.6})),
   ];
