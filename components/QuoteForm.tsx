@@ -88,7 +88,11 @@ export default function QuoteForm({product,allowSample=false}:{product?:string;a
       <label>Product of Interest
         <select required name="product" value={selectedProduct} onChange={e=>setSelectedProduct(e.target.value)}>
           <option value="">Select a product</option>
-          {products.map(p=><option key={p.slug} value={p.name}>{p.name}</option>)}
+          {products.map(p=>{
+            const label=p.slug.startsWith('snowflake-calacatta-')?p.name+' '+p.size:p.name
+            return <option key={p.slug} value={label}>{label}</option>
+          })}
+          {selectedProduct==='Snowflake Calacatta'&&<option>Snowflake Calacatta</option>}
           {['32x32','24x48'].map(size=><option key={size} value={`Calacatta Vena ${size}`}>Calacatta Vena {size}</option>)}
         </select>
       </label>
