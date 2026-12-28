@@ -15,6 +15,6 @@ export default function ProductCollection(){
       <div><span className="filter-label">Finish</span><div className="filter-buttons">{finishes.map(v=><button key={v} className={finish===v?'active':''} onClick={()=>setFinish(v)} type="button">{v}</button>)}</div></div>
       <span className="result-count">{filtered.length} product{filtered.length===1?'':'s'}</span>
     </div>
-    <div className="product-grid">{filtered.map(p=><ProductCard key={p.slug} product={p}/>)}</div>
+    <div className="product-grid">{filtered.map(p=><ProductCard key={p.slug+size} product={p} selectedSize={size}/>)}</div>
   </>
 }

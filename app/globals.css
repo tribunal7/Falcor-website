@@ -63,3 +63,8 @@ html,body{max-width:100%;overflow-x:hidden}
  .banner-copy h1{font-size:clamp(30px,9.3vw,54px)}
  .banner-art{position:static;display:block;width:100%;height:clamp(200px,59vw,380px)}
 }
+
+.surface-preview{position:relative}
+.surface-preview .card-media img.show-face{object-fit:contain;transform:none}
+.surface-preview button{position:absolute;right:12px;top:12px;border:1px solid #0002;background:#fffef9;color:#25221c;font:600 12px Arial;padding:12px 15px;cursor:pointer}
+.surface-preview button:hover,.surface-preview button:focus-visible{background:#222;color:white}
