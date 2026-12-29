@@ -68,3 +68,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .surface-preview .card-media img.show-face{object-fit:contain;transform:none}
 .surface-preview button{position:absolute;right:12px;top:12px;border:1px solid #0002;background:#fffef9;color:#25221c;font:600 12px Arial;padding:12px 15px;cursor:pointer}
 .surface-preview button:hover,.surface-preview button:focus-visible{background:#222;color:white}
+
+.cta-band .button-white{color:#24211d;background:#fff;flex:none;white-space:nowrap}
+.cta-band .button-white:hover,.cta-band .button-white:focus-visible{background:#f2efe8;color:#111}
+.cta-band .button-white:focus-visible{outline:2px solid white;outline-offset:4px}
