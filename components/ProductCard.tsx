@@ -6,8 +6,8 @@ export default function ProductCard({product,selectedSize}:{product:Product,sele
  const [view,setView]=useState(0);
  const large=selectedSize==='24x48' && product.slug==='calacatta-vena';
  const slug=large?'calacatta-vena-24x48':product.slug;
- const source=large?'/surfaces/vena-source.webp':product.slug==='ravello-ivory-24x48'?'/tile-proof/4s.webp':product.slug==='modena-sand-24x48'?'/tile-proof/5s.webp':product.images[0];
- const action=['Full face','Source photo','Surface detail'][view];
+ const source=large?'/surfaces/vena-source.webp':product.images[0];
+ const action=['Full face','Product photo','Surface detail'][view];
  return <article className="product-card">
  <div className="surface-preview">
  <Link href={`/porcelain-tile/${product.slug}/`} className="card-media">
